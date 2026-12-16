@@ -1,0 +1,138 @@
+{
+  "personalInfo": {
+    "fullName": " Chris Emmanuel I. Butal ",
+    "firstName": "Chris",
+    "title": "Project Manager and Developer",
+    "tagline": "Carpe Diem.",
+    "profileImage": "images/profile.jpg",
+    "profileImageAlt": "My Photo",
+    "about": {
+      "introduction": "Hello, I'm Chris, an aspiring IT professional. I'm a 20-year-old third-year Bachelor of Science in Information Technology (BSIT) student at Caraga State University. I have a growing passion for programming, technology, and developing systems that address real-world challenges. I believe technology is more than just lines of code. It is a tool for creating opportunities, simplifying tasks, and making a meaningful difference in people's lives.",
+      "background": "My journey as an Information Technology student has allowed me to explore how technology works and how it can be applied to solve problems. Through my academic experiences, I've been developing my understanding of programming, system development, and the logical thinking required to build functional applications. As a third-year student, I've learned that technology is a continuous learning process. Every challenge, project, and line of code is an opportunity to improve and become a better problem-solver.",
+      "interests": "Programming and Development, System Development, Technology and Innovation, Problem-Solving, and Continuous Learning.",
+      "goals": "My greatest goal is to use my talent and passion for programming to develop meaningful technological solutions for society. I want to become a developer who doesn't simply create systems because they are required, but someone who understands the problems people face and uses technology to address them. Whether it involves improving existing processes, making essential services more accessible, or developing systems that make people's daily lives easier, I want my work to have a purpose beyond the screen. I aspire to become a skilled and responsible IT professional who contributes to technological progress and creates solutions that positively impact communities."
+    },
+    "email": "chrisemmanuelbutal22@gmail.com",
+    "heroCtaText": "Explore my work",
+    "heroCtaTarget": "#projects"
+  },
+  "socialLinks": [
+    {
+      "platform": "instagram",
+      "label": "Instagram",
+      "username": "chrysyy_",
+      "url": "https://www.instagram.com/chrysyy_/"
+    },
+    {
+      "platform": "facebook",
+      "label": "Facebook",
+      "username": "Chris Emmanuel",
+      "url": "https://www.facebook.com/cj.butal.9"
+    },
+    {
+      "platform": "github",
+      "label": "GitHub",
+      "username": "chrysyy",
+      "url": "https://github.com/chrysyy"
+    }
+  ],
+  "skills": [
+    {
+      "category": "Interpersonal",
+      "items": [
+        "Communication",
+        "Active Listening",
+        "Adaptability",
+        "Problem-Solving"
+      ]
+    },
+    {
+      "category": "Teamwork",
+      "items": [
+        "Collaboration",
+        "Time Management",
+        "Conflict Resolution",
+        "Responsibility"
+      ]
+    },
+    {
+      "category": "Programming",
+      "items": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Node.js"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "level": "College",
+      "institution": "Caraga State University",
+      "yearsAttended": "2024 - 2026",
+      "graduationYear": "",
+      "program": "Bachelor of Science in Information Technology"
+    },
+    {
+      "level": "Senior High School",
+      "institution": "Agusan National High School - Senior High School",
+      "yearsAttended": "2022 - 2024",
+      "graduationYear": "",
+      "program": "Accountancy, Business, and Management (ABM)"
+    },
+    {
+      "level": "High School",
+      "institution": "Agusan National High School",
+      "yearsAttended": "2018 - 2022",
+      "graduationYear": "[YEAR GRADUATED]",
+      "program": ""
+    },
+    {
+      "level": "Elementary",
+      "institution": "Obrero Elementary School",
+      "yearsAttended": "2012 - 2018",
+      "graduationYear": "[YEAR GRADUATED]",
+      "program": ""
+    }
+  ],
+  
+
+  "projects": [
+    {
+      "title": "Calculator",
+      "description": "A browser-based calculator featuring a clean and intuitive interface for performing everyday mathematical operations.",
+      "image": "images/project1.jpg",
+      "imageAlt": "Calculator project screenshot",
+      "link": "https://calculator-calculator-xi.vercel.app",
+      "github": "https://github.com/chrysyy/calculator",
+      "category": "Web Development",
+      "technologies": ["HTML", "CSS"]
+    },
+    {
+      "title": "GovSite",
+      "description": "A government website prototype inspired by the National Research Council of the Philippines, featuring agency branding, transparency information, and organized navigation.",
+      "image": "images/project2.jpg",
+      "imageAlt": "GovSite project screenshot",
+      "link": "https://govsite-self.vercel.app",
+      "github": "https://github.com/chrysyy/govsite",
+      "category": "Web Development",
+      "technologies": ["HTML", "CSS"]
+    },
+    {
+      "title": "MyProfile",
+      "description": "A personal portfolio featuring a retro pixel-art aesthetic and game-inspired interface, built with reusable components and a modern Nuxt.js architecture.",
+      "image": "images/project3.jpg",
+      "imageAlt": "MyProfile project screenshot",
+      "link": "https://my-profile-kappa-six-10.vercel.app",
+      "github": "https://github.com/chrysyy/MyProfile",
+      "category": "Web Development",
+      "technologies": ["Nuxt.js", "Vue", "TypeScript", "CSS"]
+    }
+  ],
+
+
+  "footer": {
+    "identity": "Chris Emmanuel I. Butal",
+    "copyright": "© {year} Chris. All rights reserved."
+  }
+}

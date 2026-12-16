@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A JSON-driven personal portfolio, styled as a cozy countryside field journal.">
+  <meta name="theme-color" content="#eee7d3">
+  <title>Field Notes | CJ</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <div class="world-frame">
+    <header class="farm-header">
+      <a class="rail-brand" href="#home" aria-label="Return to the top">
+        <span class="rail-emblem" aria-hidden="true">✿</span>
+        <span class="rail-brand-copy">
+          <strong>FIELD NOTES</strong>
+          <small>PERSONAL JOURNAL</small>
+        </span>
+      </a>
+
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="rail-nav" id="primary-nav" aria-label="Main navigation">
+        <a class="active" href="#home"><span class="nav-glyph" aria-hidden="true">⌂</span><span>Home</span></a>
+        <a href="#about"><span class="nav-glyph" aria-hidden="true">✎</span><span>About</span></a>
+        <a href="#skills"><span class="nav-glyph" aria-hidden="true">▦</span><span>Skill</span></a>
+        <a href="#projects"><span class="nav-glyph" aria-hidden="true">⚒</span><span>Projects</span></a>
+        <a href="#education"><span class="nav-glyph" aria-hidden="true">▤</span><span>Education</span></a>
+        <a href="#contact"><span class="nav-glyph" aria-hidden="true">✉</span><span>Contact</span></a>
+      </nav>
+
+      <button class="lantern-toggle" id="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false" title="Toggle light and dark mode">
+        <img class="theme-lantern" src="images/fantasy-lantern.svg" alt="" aria-hidden="true">
+      </button>
+    </header>
+
+    <main id="main-content" class="journal-main">
+      <div id="loading-state" class="status-message" role="status">Opening your journal…</div>
+
+      <div id="error-state" class="status-message error-message" role="alert" hidden>
+        <h2>Your journal couldn't be opened.</h2>
+        <p id="error-text">Please check the JSON file and refresh the page.</p>
+      </div>
+
+      <div id="portfolio-content" hidden>
+        <section class="welcome-banner" id="home" aria-labelledby="hero-title">
+          <div class="banner-topline">
+            <span><i class="status-dot"></i> PERSONAL PROFILE</span>
+            <span class="save-slot">SAVE FILE <b>01</b></span>
+          </div>
+
+          <div class="hero-layout">
+            <div class="hero-copy">
+              <p class="eyebrow">A NEW DAY, A NEW CHAPTER</p>
+              <h1 id="hero-title">Hello, I'm <span id="hero-name"></span><span class="title-period">.</span></h1>
+              <p class="hero-role" id="hero-role"></p>
+              <p class="hero-tagline" id="hero-tagline"></p>
+              <a class="pixel-button" id="hero-cta" href="#projects">Explore my work <span aria-hidden="true">→</span></a>
+            </div>
+
+            <figure class="portrait-frame">
+              <span class="portrait-sparkle sparkle-one" aria-hidden="true">✦</span>
+              <img id="profile-image" src="images/profile.jpg" alt="" class="profile-image">
+              <figcaption><span class="mini-heart" aria-hidden="true">♥</span> THE PERSON BEHIND THE JOURNAL</figcaption>
+            </figure>
+          </div>
+
+          <div class="banner-landscape" aria-hidden="true">
+            <span>♧</span><span>♧</span><span>♧</span><span>✿</span><span>♧</span>
+          </div>
+        </section>
+
+        <section class="journal-section" id="about" aria-labelledby="about-title">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">A LITTLE ABOUT THE AUTHOR</p>
+              <h2 id="about-title">The Story so Far</h2>
+            </div>
+          </div>
+
+          <div class="story-sheet">
+            <div class="story-stamp" aria-hidden="true">✿<small>EST.</small></div>
+            <p id="about-introduction" class="about-lead"></p>
+
+            <div class="story-columns">
+              <article>
+                <span class="note-icon" aria-hidden="true">⌂</span>
+                <h3>Where I Started</h3>
+                <p id="about-background"></p>
+              </article>
+
+              <article>
+                <span class="note-icon" aria-hidden="true">♡</span>
+                <h3>What Keeps Me Curious</h3>
+                <div id="about-interests" class="interest-tags"></div>
+              </article>
+
+              <article>
+                <span class="note-icon" aria-hidden="true">↗</span>
+                <h3>What I'm Growing Toward</h3>
+                <p id="about-goals"></p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="journal-section" id="skills" aria-labelledby="skills-title">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">SKILLS & ABILITIES</p>
+              <h2 id="skills-title">Skill</h2>
+            </div>
+          </div>
+
+          <p class="section-intro">A collection of tools, abilities, and things learned along the way.</p>
+          <div class="skills-grid" id="skills-list"></div>
+        </section>
+
+        <section class="journal-section" id="projects" aria-labelledby="projects-title">
+          <div class="section-heading section-heading-row">
+            <div>
+              <p class="eyebrow">CRAFTED WITH CARE</p>
+              <h2 id="projects-title">Project</h2>
+            </div>
+          </div>
+
+          <div class="project-toolbar">
+            <p>A selection of projects I have worked on.</p>
+            <label class="filter-control">
+              FILTER PROJECTS
+              <select id="project-filter">
+                <option value="all">All projects</option>
+              </select>
+            </label>
+          </div>
+
+          <div class="projects-grid" id="projects-list"></div>
+          <p class="empty-state" id="projects-empty" hidden>No projects match this filter yet.</p>
+        </section>
+
+        <section class="journal-section" id="education" aria-labelledby="education-title">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">EDUCATIONAL BACKGROUND</p>
+              <h2 id="education-title">Education</h2>
+            </div>
+          </div>
+
+          <div class="education-list" id="education-list"></div>
+        </section>
+
+        <section class="mailbox-section" id="contact" aria-labelledby="contact-title">
+          <div class="mailbox-art" aria-hidden="true">✉</div>
+          <p class="eyebrow">THE MAILBOX IS OPEN</p>
+          <h2 id="contact-title">Let's make something grow.</h2>
+          <p class="contact-intro">Have a question, an idea, or a quest to share? Leave a note.</p>
+          <p id="contact-email" class="contact-email"></p>
+          <div id="social-links" class="social-links"></div>
+        </section>
+      </div>
+
+      <footer class="site-footer">
+        <p id="footer-identity">[YOUR FULL NAME]</p>
+        <p id="footer-copyright">© [YEAR] [YOUR FULL NAME]. All rights reserved.</p>
+        <p class="footer-note">A portfolio grown with patience, curiosity, and care.</p>
+      </footer>
+
+      <button class="back-to-top" id="back-to-top" type="button" aria-label="Back to top" hidden>↑</button>
+    </main>
+  </div>
+</body>
+</html>
