@@ -150,11 +150,11 @@ Remember to replace placeholder values with your actual information.
 
 ## GitHub Repository
 
-[YOUR GITHUB REPOSITORY URL]
+https://github.com/chrysyy/portfolio
 
 ## Live Website
 
-[YOUR GITHUB PAGES URL]
+https://chrysyy.github.io/portfolio/
 
 ## Deployment
 
