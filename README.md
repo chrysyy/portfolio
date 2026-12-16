@@ -1,6 +1,7 @@
 # JSON-Driven Personal Portfolio Website
 
 **Author:** Chris Emmanuel I. Butal 
+
 **Section:** CSFV1
 
 ## Project Description
